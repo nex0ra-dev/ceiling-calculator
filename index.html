@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор расчета светильников для натяжного потолка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="title">
+        <h1>💡 Калькулятор освещения потолка</h1>
+        <p>Рассчитайте количество светильников по нормам СП</p>
+    </div>
+
+    <div class="calculator-wrapper">
+        <div class="input">
+            Тип помещения:
+            <select id="room-type">
+                <option value="0">-- Выберите тип комнаты --</option>
+                <option value="250">Кабинет/Школа/Библиотека</option>
+                <option value="150">Спальня</option>
+                <option value="150">Гостиная</option>
+                <option value="200">Детская комната</option>
+                <option value="150">Кухня</option>
+                <option value="75">Гардероб</option>
+                <option value="50">Коридор/Прихожая</option>
+                <option value="50">Ванная/Туалет</option>
+            </select>
+            <br>
+
+            Площадь комнаты:
+            <input type="number" id="area" value="10" min="1"> м<sup>2</sup>
+            <br>
+
+            Высота потолков:
+            <input type="number" id="height" value="2.7" step="0.1" min="1"> м
+            <br>
+
+            Дизайн интерьера:
+            <input type="radio" name="design" value="1.0" checked> Светлый
+            <input type="radio" name="design" value="1.4"> Тёмный
+            <br>
+
+            Мощность одной лампочки:
+            <input type="radio" name="power" value="450" checked> 5-6 Вт
+            <input type="radio" name="power" value="700"> 7-9 Вт
+            <input type="radio" name="power" value="1000"> 10-12 Вт
+            <br>
+
+            <button class="result-button" onclick="calculate()">Рассчитать</button>
+        </div>
+        <div class="result" id="result-box">
+            <h2>Результат расчета:</h2>
+            <p id="result-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
