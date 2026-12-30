@@ -107,3 +107,59 @@ input[type="radio"] {
 .result b {
     font-size: 25px;
 }
+@media (max-width: 600px) {
+    .title {
+        margin: 4vh auto 2.5vh auto;
+        padding: 0 15px;
+    }
+    .title h1 {
+        font-size: 23px;
+        margin-bottom: 6px;
+    }
+    .title p {
+        font-size: 16px;
+        font-weight: normal;
+        color: #444444;
+    }
+    .calculator-wrapper {
+        width: 92%;
+        max-width: 400px;
+    }
+    .input {
+        font-size: 17px;
+        padding: 16px 18px 20px 18px;
+        line-height: 1.9;
+    }
+    select {
+        width: 100%;
+        margin-top: 4px;
+        margin-bottom: 4px;
+        font-size: 16px;
+        height: 36px;
+    }
+    input[type="number"] {
+        width: 60px;
+        height: 30px;
+        font-size: 16px;
+    }
+    input[type="radio"] {
+        margin-left: 6px;
+        margin-right: 3px;
+        transform: scale(1.05);
+    }
+    .result-button {
+        width: 100%;
+        height: 44px;
+        font-size: 18px;
+        margin-top: 16px;
+    }
+    .result h2 {
+        font-size: 18px;
+    }
+    .result p {
+        font-size: 17px;
+    }
+    .result b {
+        font-size: 21px;
+    }
+}
